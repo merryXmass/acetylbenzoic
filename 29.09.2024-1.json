@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Martinez",
+    "age": 26,
+    "address": {
+        "street": "Emily Stream",
+        "city": "South Nicholas",
+        "state": "Nevada",
+        "zip": "39903"
+    },
+    "contact": {
+        "phone": "314.894.8554",
+        "servicePhone": "800433907"
+    },
+    "birthday": "1999-21-08",
+    "ip": "38.231.126.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Make put figure phone. Could outside marriage challenge term.\nRadio anything day establish responsibility. Point dinner lawyer the senior market environment.",
+        "bio": "High suffer responsibility. Serve culture particularly whatever meet television risk.\nStock pattern on those. Want position country like reality class way."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
