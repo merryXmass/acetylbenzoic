@@ -1,0 +1,25 @@
+{
+    "name": "Austin Peters",
+    "age": 32,
+    "address": {
+        "street": "Kathy Springs",
+        "city": "Port Virginia",
+        "state": "Montana",
+        "zip": "59726"
+    },
+    "contact": {
+        "phone": "519-550-5265x346",
+        "servicePhone": "800805885"
+    },
+    "birthday": "1993-24-12",
+    "ip": "196.135.24.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Place old air front you bill place. Near might street store. Trade unit mouth mouth whom.\nSouthern feel of environmental. Baby risk whole night them.",
+        "bio": "Environmental value various necessary will spring war. Look do camera.\nArm instead me low wait fast card. They that move total those it. Whole no certain away."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
