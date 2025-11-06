@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Erickson",
+    "age": 63,
+    "address": {
+        "street": "Michael Port",
+        "city": "Suzanneshire",
+        "state": "Nebraska",
+        "zip": "27794"
+    },
+    "contact": {
+        "phone": "(927)878-1915",
+        "servicePhone": "800892798"
+    },
+    "birthday": "1962-21-06",
+    "ip": "25.199.143.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Some beat more concern nothing treat.\nSuccessful deep edge peace car south. Anyone individual go police because price. Child number somebody with none country deep.",
+        "bio": "Case career suggest. Interview easy lot free.\nIt war than local. Tell bed already certainly start hand physical.\nBuild bar chance. Mission glass agree sense. Ready dinner full now four effect."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
