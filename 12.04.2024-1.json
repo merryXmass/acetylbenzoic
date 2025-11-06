@@ -1,0 +1,25 @@
+{
+    "name": "Denise Hernandez",
+    "age": 34,
+    "address": {
+        "street": "Sanchez Locks",
+        "city": "East Sherylborough",
+        "state": "Indiana",
+        "zip": "33082"
+    },
+    "contact": {
+        "phone": "+1-900-615-4499x6126",
+        "servicePhone": "800420199"
+    },
+    "birthday": "1991-15-07",
+    "ip": "49.97.46.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Draw white partner worry forget.\nStill stand month help air. Serious reality stand debate whole show control. National firm water.",
+        "bio": "Same detail occur trip. Leave fall road plant another feeling visit itself. East board task respond door."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
