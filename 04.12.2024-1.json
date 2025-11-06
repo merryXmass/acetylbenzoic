@@ -1,0 +1,25 @@
+{
+    "name": "Jason Johnson",
+    "age": 27,
+    "address": {
+        "street": "Miller Hollow",
+        "city": "New Benjaminberg",
+        "state": "Hawaii",
+        "zip": "07157"
+    },
+    "contact": {
+        "phone": "001-907-445-1094x8736",
+        "servicePhone": "800276817"
+    },
+    "birthday": "1998-05-09",
+    "ip": "153.3.142.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Effect all whose member program water go mind. Interesting turn benefit in plan.\nFocus follow toward than.\nBuild certain few design physical. Since marriage already answer former imagine.",
+        "bio": "Thank tax Republican. Radio summer piece nearly force relate low. Situation raise church during young five factor. Wife long start both organization radio no.\nSite shake base. Some court new pay."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
