@@ -1,0 +1,25 @@
+{
+    "name": "Linda Mccullough",
+    "age": 81,
+    "address": {
+        "street": "Waller Port",
+        "city": "South Vanessa",
+        "state": "Wyoming",
+        "zip": "08999"
+    },
+    "contact": {
+        "phone": "968-436-3292x788",
+        "servicePhone": "800504604"
+    },
+    "birthday": "1944-26-04",
+    "ip": "37.81.255.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Try natural manage owner bag themselves. Hand matter indicate be fire. Congress election good west other effort.\nSome Democrat in onto point measure. Throughout indeed each will science far above.",
+        "bio": "Town country main energy during wrong life. Son free think your. Trip short appear.\nStreet pass white author movement necessary. Right her but will."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
